@@ -16,7 +16,8 @@ The most important departures from the normal 2014 rules currently established a
 - **Critical hits:** maximize one set of critical-hit damage dice and roll the other set.
 - **Self-use potions:** drinking your own potion is a bonus action; administering one to someone else remains an action.
 - **Variant: Encumbrance:** used.
-- **Flanking, Overrun, and Shove Aside:** used.
+- **Flanking, Overrun, Shove Aside, Disarm, and Tumble:** used.
+- **Cleaving Through Creatures:** used only in fights the DM announces as cleaving fights.
 - **Facing and Mark:** not used.
 - **Magic item identification:** uses the more difficult identification approach.
 
@@ -114,9 +115,31 @@ Any additional damage dice that are part of the critical, such as Sneak Attack o
 - **Shove Aside:** used.
 - **Facing:** not used.
 - **Mark:** not used.
-- **Disarm:** under consideration.
-- **Tumble:** under consideration.
-- **Cleaving Through Creatures:** under consideration for situational use rather than established as an always-on rule.
+- **Disarm:** used.
+- **Tumble:** used.
+- **Cleaving Through Creatures:** used situationally, only when the DM announces it for an encounter.
+
+### Disarm
+
+A creature can use a weapon attack to try to knock a weapon or other held item from a target's grasp. The attacker makes an attack roll contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check.
+
+- If the attacker wins, the attack deals no damage or other effect, but the target drops the item.
+- The attacker has disadvantage if the target is holding the item with two or more hands.
+- The target has advantage if it is larger than the attacker, and disadvantage if it is smaller.
+
+A disarm replaces one attack, so a character with Extra Attack can disarm with one attack and make their other attacks normally. Enemies can use this rule too.
+
+### Tumble
+
+As an action or a bonus action, a creature can try to tumble through a hostile creature's space. It makes a Dexterity (Acrobatics) check contested by the hostile creature's Dexterity (Acrobatics) check. If the tumbler wins, it can move through that creature's space once this turn.
+
+Tumbling does not prevent opportunity attacks.
+
+### Cleaving Through Creatures
+
+This rule applies only in encounters the DM announces as cleaving fights, usually against large groups of weaker foes.
+
+When a melee attack reduces an undamaged creature to 0 hit points, any excess damage can carry over to another creature within the attacker's reach. If the original attack roll would hit that creature, it takes the remaining damage. If that creature was also undamaged and is reduced to 0 hit points, the excess carries over again, until there are no valid targets or the carried damage fails to drop an undamaged creature.
 
 ## Alignment
 
