@@ -43,9 +43,17 @@ Ko'Maru uses the Tortle mechanics from *Mordenkainen Presents: Monsters of the M
 
 **Withdrawn:** Gilly's player has left the table, so Gilly is not part of the starting party.
 
-## New Character
+## Turambar Graystar
 
-A new player is joining the table. Their character is currently being created. Once the player's choices are established, a player-safe summary can be added here.
+**Half-Elf Rogue 5 — Arcane Trickster — Faceless**
+
+Turambar is a pre-campaign character prepared for *The Dying of the Light*. Personal motivations, relationships, and unrevealed backstory are intentionally omitted from this shared guide.
+
+## Tony the Great
+
+**Zariel Tiefling Fighter 5 — Champion — Entertainer**
+
+**Withdrawn:** Tony the Great is not part of the starting party.
 
 ---
 
