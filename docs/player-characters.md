@@ -27,7 +27,7 @@ She has begun investigating what happened.
 
 Pip is a pre-campaign character being prepared for *The Dying of the Light*.
 
-Pip's conversion to the campaign's 2014 rules baseline is still being finalized. Personal motivations, relationships, and other player-specific information are intentionally not included in this shared guide.
+Pip uses the **Lupin** species from *Ravenloft: The Horrors Within* as a DM-approved exception to the usual source list, adapted to the campaign's 2014 rules baseline. A few of Pip's level 5 choices are still being made. Personal motivations, relationships, and other player-specific information are intentionally not included in this shared guide.
 
 ## Ko'Maru
 
@@ -41,9 +41,7 @@ Ko'Maru uses the Tortle mechanics from *Mordenkainen Presents: Monsters of the M
 
 **Tiefling Ranger 5 — Beast Master — Farmer**
 
-Gilly is a pre-campaign character. Personal history, motivations, relationships, and unrevealed backstory are intentionally omitted from this shared guide.
-
-Some current sheet entries may come from D&D Beyond's 2024 rules presentation and are still under review against the campaign's 2014 baseline.
+**Withdrawn:** Gilly's player has left the table, so Gilly is not part of the starting party.
 
 ## New Character
 
