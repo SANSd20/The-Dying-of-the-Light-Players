@@ -37,14 +37,6 @@ Ko'Maru is a quiet, protective follower of Eldath who prefers peaceful solutions
 
 Ko'Maru uses the Tortle mechanics from *Mordenkainen Presents: Monsters of the Multiverse*. Personal motivations, relationships, and unrevealed backstory are intentionally omitted from this shared guide.
 
-## Gilly
-
-**Tiefling Ranger 5 — Beast Master — Farmer**
-
-Gilly is a pre-campaign character. Personal history, motivations, relationships, and unrevealed backstory are intentionally omitted from this shared guide.
-
-Gilly's **Farmer** background is a customized background built with the 2014 *Player's Handbook* background-customization rules.
-
 ## New Character
 
 A new player is joining the table. Their character is currently being created. Once the player's choices are established, a player-safe summary can be added here.
