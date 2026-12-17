@@ -5,6 +5,11 @@ title: The Dying of the Light
 
 # The Dying of the Light
 
+<figure style="margin: 0 0 1.5em 0;">
+  <img src="{{ '/assets/images/ida-candlelit-mystery.jpg' | relative_url }}" alt="Ida, in pale cleric's robes, sits by candlelight beside a bed covered in notes, portraits, and a city map linked with red string." style="width: 100%; height: auto; border-radius: 4px;">
+  <figcaption style="font-size: 0.9em; font-style: italic; text-align: center; margin-top: 0.4em;">Ida, off duty, trying to work out what happened.</figcaption>
+</figure>
+
 ## Player Campaign Guide
 
 **Dungeons & Dragons 5th Edition — 2014 Rules**
