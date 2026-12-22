@@ -94,7 +94,7 @@ The campaign's rules baseline is **D&D 5th Edition (2014)**. See the [Campaign R
 
 ## Campaign Status
 
-**Pre-Session 1.** The campaign has not yet begun. Characters other than returning survivor Ida should not be assumed to have met, joined a party, or participated in campaign events until those things actually happen in play.
+**Session 0 complete.** Ida's prologue is under way (see [Campaign Recaps](recaps.md)); the full table has not yet played Session 1. Characters other than returning survivor Ida should not be assumed to have met, joined a party, or participated in campaign events until those things actually happen in play.
 
 As sessions are played, this site can grow into the table's player-safe campaign reference for established characters, discoveries, locations, factions, recaps, handouts, and campaign rules.
 

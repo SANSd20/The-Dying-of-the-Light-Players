@@ -6,7 +6,7 @@ The guide is intentionally spoiler-safe. DM-only campaign development, hidden hi
 
 ## Status
 
-**Pre-Session 1**
+**Session 0 complete.** Ida's prologue is being played over Discord; see the Recaps page.
 
 The player guide is being developed as the table's ongoing, spoiler-safe campaign reference.
 
