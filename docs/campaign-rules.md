@@ -123,7 +123,7 @@ All of these come from the 2014 *Dungeon Master's Guide*, which players aren't e
 
 ### Flanking
 
-*Source: Dungeon Master's Guide (2014), p. 251.*
+*Source: Dungeon Master's Guide (2014), chapter 8, Using Miniatures, p. 251.*
 
 You flank an enemy when you and at least one ally are adjacent to it on opposite sides or opposite corners of its space. While flanking, each of you has advantage on melee attack rolls against that enemy.
 
@@ -135,7 +135,7 @@ You flank an enemy when you and at least one ally are adjacent to it on opposite
 
 ### Overrun
 
-*Source: Dungeon Master's Guide (2014), p. 272.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Action Options, p. 272.*
 
 As an action or a bonus action, you can try to force your way through a hostile creature's space. Make a Strength (Athletics) check contested by its Strength (Athletics) check. If you win, you can move through its space once this turn.
 
@@ -143,13 +143,13 @@ As an action or a bonus action, you can try to force your way through a hostile 
 
 ### Shove Aside
 
-*Source: Dungeon Master's Guide (2014), p. 272.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Action Options, p. 272.*
 
 When you use the normal Shove attack, you can push the target sideways instead of away from you. Your Strength (Athletics) check has disadvantage. If you succeed, you move the target 5 feet to a different space within your reach.
 
 ### Disarm
 
-*Source: Dungeon Master's Guide (2014), p. 271.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Action Options, p. 271.*
 
 A creature can use a weapon attack to try to knock a weapon or other held item from a target's grasp. The attacker makes an attack roll contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check.
 
@@ -161,7 +161,7 @@ A disarm replaces one attack, so a character with Extra Attack can disarm with o
 
 ### Tumble
 
-*Source: Dungeon Master's Guide (2014), p. 272.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Action Options, p. 272.*
 
 As an action or a bonus action, a creature can try to tumble through a hostile creature's space. It makes a Dexterity (Acrobatics) check contested by the hostile creature's Dexterity (Acrobatics) check. If the tumbler wins, it can move through that creature's space once this turn.
 
@@ -169,7 +169,7 @@ Tumbling does not prevent opportunity attacks.
 
 ### Cleaving Through Creatures
 
-*Source: Dungeon Master's Guide (2014), p. 272.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Combat Options, p. 272.*
 
 This rule applies only in encounters the DM announces as cleaving fights, usually against large groups of weaker foes.
 
