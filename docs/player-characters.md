@@ -7,7 +7,7 @@ title: Player Characters
 
 [← Player Campaign Guide](./)
 
-**Pre-Session 1:** These are characters expected to be involved when the campaign begins. Except for Ida's established history from the previous campaign, this does not mean these characters have already met or formed a party.
+**Before Session 1:** These are characters expected to be involved when the campaign begins. Except for Ida's established history from the previous campaign, this does not mean these characters have already met or formed a party.
 
 ## Ida
 
