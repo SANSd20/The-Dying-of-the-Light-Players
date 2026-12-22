@@ -25,6 +25,8 @@ Characters begin at **5th level** and use the **2014 D&D 5th Edition rules basel
 
 *Baldur's Gate: Descent into Avernus* is a campaign/adventure source, but it is **not** part of the normal player character-creation source list.
 
+When a race appears in both *Monsters of the Multiverse* and another of these books, use the *Monsters of the Multiverse* version.
+
 If you are unsure whether a D&D Beyond option comes from an approved source, ask the DM.
 
 ## Tasha's Optional Class Features
@@ -45,6 +47,8 @@ No current pre-Session-1 character is assumed to have customized a background un
 ## Ability Scores
 
 Use **point buy** for ability scores.
+
+You may move your race's ability score increases to different abilities, using the **Customizing Your Origin** rules in *Tasha's Cauldron of Everything*. Each increase must go to a different ability, and no score can go above 20.
 
 ## Starting Equipment
 
