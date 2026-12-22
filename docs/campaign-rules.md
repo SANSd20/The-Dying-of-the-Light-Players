@@ -17,7 +17,7 @@ The most important departures from the normal 2014 rules currently established a
 - **Self-use potions:** drinking your own potion is a bonus action; administering one to someone else remains an action.
 - **Variant: Encumbrance:** used.
 - **Flanking, Overrun, Shove Aside, Disarm, and Tumble:** used.
-- **Cleaving Through Creatures:** used only in fights the DM announces as cleaving fights.
+- **Cleaving Through Creatures:** used, but only with weapons that deal slashing damage (house rule).
 - **Facing and Mark:** not used.
 - **Magic item identification:** uses the more difficult identification approach.
 
@@ -117,7 +117,7 @@ Any additional damage dice that are part of the critical, such as Sneak Attack o
 - **Mark:** not used.
 - **Disarm:** used.
 - **Tumble:** used.
-- **Cleaving Through Creatures:** used situationally, only when the DM announces it for an encounter.
+- **Cleaving Through Creatures:** used, with a house rule: only attacks with a weapon that deals slashing damage can cleave.
 
 All of these come from the 2014 *Dungeon Master's Guide*, which players aren't expected to own. The sections below explain each rule in plain terms.
 
@@ -169,13 +169,13 @@ Tumbling does not prevent opportunity attacks.
 
 ### Cleaving Through Creatures
 
-*Source: Dungeon Master's Guide (2014), chapter 9, Combat Options, p. 272.*
+*Source: Dungeon Master's Guide (2014), chapter 9, Combat Options, p. 272, with a campaign house rule.*
 
-This rule applies only in encounters the DM announces as cleaving fights, usually against large groups of weaker foes.
+**House rule:** you must be attacking with a weapon that deals slashing damage, such as a longsword, scimitar or greataxe. With one, cleaving works in any fight. Other weapons can't cleave.
 
-When a melee attack reduces an undamaged creature to 0 hit points, any excess damage can carry over to another creature within the attacker's reach. If the original attack roll would hit that creature, it takes the remaining damage. If that creature was also undamaged and is reduced to 0 hit points, the excess carries over again, until there are no valid targets or the carried damage fails to drop an undamaged creature.
+When your melee attack with that weapon reduces an undamaged creature to 0 hit points, the leftover damage carries over to another creature within your reach, as long as your original attack roll would hit it. If that creature was also undamaged and drops to 0 hit points, the rest keeps carrying over, until there are no valid targets or the carried damage fails to drop an undamaged creature.
 
-*Example:* In an announced cleaving fight, the paladin hits an unhurt cultist with 9 hit points for 20 damage. The extra 11 damage carries to a second unhurt cultist in reach, if the same attack roll would hit it. That cultist drops too, and the last 2 damage carries to a third cultist, which is hurt but stays up, so the chain ends.
+*Example:* The paladin hits an unhurt cultist that has 9 hit points with a longsword for 20 damage. The extra 11 damage carries to a second unhurt cultist in reach, if the same attack roll would hit it. That cultist drops too, and the last 2 damage carries to a third cultist, which is hurt but stays up, so the chain ends.
 
 ## Alignment
 
